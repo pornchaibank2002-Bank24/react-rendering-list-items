@@ -70,8 +70,8 @@ const movies = [
     year: "2011–",
     runtime: "56 min",
     director: "N/A",
-    image:
-      "https://images-na.ssl-images-amazon.com/images/M/MV5BNDc1MGUyNzItNWRkOC00MjM1LWJjNjMtZTZlYWIxMGRmYzVlXkEyXkFqcGdeQXVyMzU3MDEyNjk@._V1_SX1777_CR0,0,1777,999_AL_.jpg",
+    image: 
+      "https://image.tmdb.org/t/p/w500/j4j9whw4xlKkKPsqCmkb0zpJnfQ.jpg",
     genres: ["Adventure", "Drama", "Fantasy"],
     imdbRating: "9.5",
     imdbVotes: "1,046,830",
@@ -159,7 +159,7 @@ const movies = [
     runtime: "N/A",
     director: "Justin Kurzel",
     image:
-      "https://images-na.ssl-images-amazon.com/images/M/MV5BN2EyYzgyOWEtNTY2NS00NjRjLWJiNDYtMWViMjg5MWZjYjgzXkEyXkFqcGdeQXVyNjUwNzk3NDc@._V1_.jpg",
+      "https://images.justwatch.com/poster/270297206/s718/suikastcinin-inanci.jpg",
     genres: ["Action", "Adventure", "Fantasy"],
     imdbRating: "N/A",
     imdbVotes: "N/A",
